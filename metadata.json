@@ -1,0 +1,6 @@
+{
+  "name": "분실물 관리대장",
+  "description": "분실물 등록·보관 현황 관리 및 보관 기한·이관 대상 계산기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
